@@ -10,7 +10,7 @@ model_training.py trains models and saves them. It uses data sets from /datasets
 
 `RTEngine`: This class loads all models from the model's directory and stores them in a list (1-30) predictions can be made using the `prediction_alg()` method.
 
-`GameState`: This tracks the game state using the data pipeline from `server.py`. Features to make predictions will be derived using this functionality **data pipeline is from `server.py`, a new method was added called `get_output()`. `test_battly.py` calls this method and passes it to our games state class
+`GameState`: This tracks the game state using the data pipeline from `server.py`. Features to make predictions will be derived using this functionality. The data pipeline is from `server.py`, a new method was added called `get_output()`. `test_battly.py` calls this method and passes it to our games state class
 
 The game produces new telemetry data. It prints all the turn numbers with the respective predicted winner and the actual winner for an entire game. This is done by the `print_probability_list()` method in the real-time engine. This information is stored in the `game_predicton_info` subfolder.
 
