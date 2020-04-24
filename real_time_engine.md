@@ -14,7 +14,7 @@ model_training.py trains models and saves them. It uses data sets from /datasets
 
 The game produces new telemetry data. It prints all the turn numbers with the respective predicted winner and the actual winner for an entire game. This is done by the `print_probability_list()` method in the real-time engine. This information is stored in the `game_predicton_info` subfolder.
 
-RTE_Analysis script: This script can be found in the Engine_Analysis subfolder. When this script is ran, it will summarize all files in the `game_prediction_info` folder and produce a new CSV file. This new CSV file is a confusion matrix break down turn-by-turn for each game. The script produces:
+`RTE_Analysis` script: This script can be found in the `Engine_Analysis` subfolder. It summarizes all files in the `game_prediction_info` folder and produces a new CSV file. This new CSV file is a confusion matrix break down turn-by-turn for each game. The script produces:
 
 Confusion Matrix: 
 
