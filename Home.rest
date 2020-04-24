@@ -6,4 +6,4 @@ This project's initial requirements are summarized below:
 * implement a supervised machine learning classification algorithm that predicts the outcome of a match given the current game state
 * develop a real-time analytics engine that runs simultaneously with match playback and should predict odds of winning and describe the agent behaviors
 
-This list of requirements makes it clear that our software suite needs to be modular, standardized, well-documented, and easily reproducible. We have achieved all of these adjectives with our architecture.
+We have achieved most of these adjectives with our architecture.
