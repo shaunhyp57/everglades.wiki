@@ -1,0 +1,9 @@
+This project's initial requirements are summarized below:
+
+* characterize match output to determine behaviors that most often lead to wins
+* create AI scripts of targeted behaviors to test hypotheses from characterization activity
+* propose new metrics to predict agent performance
+* implement a supervised machine learning classification algorithm that predicts the outcome of a match given the current game state
+* develop a real-time analytics engine that runs simultaneously with match playback and should predict odds of winning and describe the agent behaviors
+
+This list of requirements makes it clear that our software suite needs to be modular, standardized, well-documented, and easily reproducible. We have achieved all of these adjectives with our architecture.
