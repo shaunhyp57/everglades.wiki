@@ -2,7 +2,7 @@
 
 Data Analytics was 
 
-## Analytics Process Overview
+### Analytics Process Overview
 * Gather Data
 * Prepare Data
 * Analyze Data
